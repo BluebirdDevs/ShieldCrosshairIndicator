@@ -79,7 +79,7 @@ public class MixinInGameHud {
     private static void drawCenteredCrosshair(GuiGraphicsExtractor instance, RenderPipeline pipeline, Identifier sprite, float x, float y, int w, int h) {
         try {
             Method m = instance.getClass().getMethod(
-                    "centered_crosshair$drawGuiTexture",
+                    "centerTheCwosshairPwease",
                     pipeline.getClass(),
                     sprite.getClass(),
                     float.class,
